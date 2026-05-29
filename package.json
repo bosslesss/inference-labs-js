@@ -1,0 +1,47 @@
+{
+  "name": "inference-labs",
+  "version": "0.1.0",
+  "description": "Official JavaScript/TypeScript client for Inference Labs — vendor-neutral router for the major cloud LLMs (OpenAI/Azure, Anthropic, Google, AWS Bedrock).",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test ./test/*.test.mjs",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "llm", "openai", "anthropic", "claude", "gemini",
+    "router", "ai", "inference", "openrouter-alternative",
+    "vendor-neutral"
+  ],
+  "author": "Inference Labs <hello@inference-labs.com>",
+  "license": "Apache-2.0",
+  "homepage": "https://inference-labs.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bosslesss/inference-labs-js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bosslesss/inference-labs-js/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^20.11.0"
+  }
+}
